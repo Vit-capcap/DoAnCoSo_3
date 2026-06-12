@@ -1,0 +1,274 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .main {
+      padding: 10px;
+      margin: 30px;
+      width: 1200px;
+      height: 670px;
+      display: flex;
+      flex-direction: column;
+      border-radius: 10px;
+      background-color: #dddddd;
+      box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.3);
+      .Header {
+        width: 100%;
+        height: 50px;
+        background-color: #005AA7;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        gap: 10PX;
+  
+        .icon {
+          width: 80px;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          #icon_menu {
+            color: #ffffff;
+            font-size: 19px;
+          }
+        }
+  
+        .img_name_admin {
+          height: 100%;
+          display: flex;
+          align-items: center;
+          flex-direction: row;
+          padding: 10px;
+  
+          #Img_admin {
+            width: 35px;
+            height: 35px;
+            border-radius: 30px;
+          
+            img{
+              width: 100%;
+              height: 100%;
+              border-radius: 30px;
+
+            }
+          }
+
+          #Name_admin{
+            width: 150px;
+            height: 100%;
+            color: #ffffff;
+            padding: 10px;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+          }
+        }
+
+        #topic{
+          width: 100%;
+          height: 100%;
+          font-size: 18px;
+          font-weight: 600;
+          padding: 10px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          padding-left: 200px ;
+        
+        }
+  
+        .button_logout {
+          width: 300px;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding-top: 20PX;
+  
+  
+          button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 120px;
+            height: 25px;
+            border-radius: 20px;
+            font-size: 14px;
+            border: 0;
+          }
+        }
+      }
+  
+      .Centrer {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+        .Menu {
+          width: 0px;
+          height: 100%;
+          background-color: #0059a7c6;
+          transition: width 0.5s ease, left 1.5s ease;
+          box-shadow: 4px 0 10px rgba(0, 0, 0, 0.3);
+          z-index: 1000;
+          overflow: hidden;
+      
+          ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+  
+            li {
+              background-color: #6e91ea;
+              color: white;
+              padding: 10px 15px;
+              /* // margin-bottom: 1px; */
+              cursor: pointer;
+              border-bottom: 1px solid #ffffff8b;
+              transition: background-color 0.5s ease;
+            }
+  
+            li:hover {
+              background-color: #0048ff;
+            }
+  
+  
+          }
+        }
+  
+        .active {
+          width: 250px;
+          left: 0;
+        }
+  
+        .List_Revenue_Product {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          /* // justify-content: center; */
+          align-items: center;
+          flex-direction: column;
+          background-color: #6e91ea;
+         
+
+          .Search{
+            display: flex;
+            /* // justify-content: center; */
+            align-items: center;
+            width: 100%;
+            height: 40px;
+            background-color: #ffffff;
+            
+            input{
+                margin-left: 50px;
+                width: 400px;
+                height: 30px;
+                border-radius: 10px;
+                border: 1px solid #aaa;
+                padding: 15px;
+                font-size: 15px;
+
+            }
+          }
+          .Show_Revenue{
+            overflow-y: auto;
+            display: grid;
+            width: 100%;
+            height: 565px;
+            display: flex;
+            /* // justify-content: center; */
+            align-items: center;
+            flex-direction: column;
+            gap: 20px;
+            padding: 15px;
+            background-color: #dbdbdb;
+
+            .topic_revenue_product{
+              width: 950px;
+              height: 40px;
+              background-color: #3a3a3a;
+              color: #ffffff;
+              display: flex;
+              align-items: center;
+              flex-direction: row;
+
+              #boder{
+                width: 1px;
+                height: 22px;
+                background-color: #ffffff;
+              }
+
+              #stt,  #id_sp, #name_sp, #inventory, #sold, #revenue {
+                height: 100%;
+                display: flex;
+                align-items: center;
+                padding: 10px;
+                font-size: 15px;
+              }
+
+              #stt { width: 50px; }
+              #id_sp { width: 70px; }
+              #name_sp { width: 350px; }
+              #inventory { width: 100px; }
+              #sold { width: 100px; }
+              #revenue { width: 150px; }
+
+
+            }
+
+            .list_revenue_product {
+              width: 100%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              flex-direction: column;
+              gap: 2px;
+
+              .product {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: row;
+                background-color: #ffffff;
+                border: 1px solid #aaa;
+                transition: 0.5s ease;
+
+                #boder {
+                  width: 1px;
+                  height: 22px;
+                  background-color: #000000;
+                }
+
+                #stt, #id_sp, #name_sp, #inventory, #sold, #revenue {
+                  display: flex;
+                  align-items: center;
+                  padding: 10px;
+                  font-size: 15px;
+                }
+                #stt { width: 50px; }
+                #id_sp { width: 70px; }
+                #name_sp { width: 350px; }
+                #inventory { width: 100px; }
+                #sold { width: 100px; }
+                #revenue { width: 274px; }
+              }
+            }
+
+            
+
+            
+            .product:hover{
+                border: 1px solid #ffffff ;
+                box-shadow: 0 0px 10px #1d5dff;
+            }
+          }  
+        }
+      }    
+    }
+}
+    
+    

@@ -1,0 +1,315 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .main {
+      padding: 10px;
+      margin: 30px;
+      width: 1200px;
+      height: 670px;
+      display: flex;
+      flex-direction: column;
+      border-radius: 10px;
+      background-color: #dddddd;
+      box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.3);
+      .Header {
+        width: 100%;
+        height: 50px;
+        background-color: #005AA7;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        gap: 10px;
+        .icon {
+          width: 80px;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          #icon_menu {
+            color: #ffffff;
+            font-size: 19px;
+          }
+        }
+  
+        .img_name_admin {
+          height: 100%;
+          display: flex;
+          align-items: center;
+          flex-direction: row;
+          padding: 10px;
+  
+          #Img_admin {
+            width: 35px;
+            height: 35px;
+            border-radius: 30px;
+            img{
+              width: 100%;
+              height: 100%;
+              border-radius: 30px;
+
+            }
+          }
+
+          #Name_admin{
+            width: 150px;
+            height: 100%;
+            color: #ffffff;
+            padding: 10px;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+          }
+        }
+        #topic{
+          width: 100%;
+          height: 100%;
+          font-size: 18px;
+          font-weight: 600;
+          padding: 10px;
+          color: #ffffff;
+          display: flex;
+          align-items: center;
+          padding-left: 200px;
+          
+
+
+
+        }
+  
+        .button_logout {
+          width: 300px;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding-top: 20px;a
+  
+  
+          button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 120px;
+            height: 25px;
+            border-radius: 20px;
+            font-size: 14px;
+            border: 0;
+          }
+        }
+      }
+  
+      .Centrer {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+        .Menu {
+          width: 0px;
+          height: 100%;
+          background-color: #0059a7c6;
+          transition: width 0.5s ease, left 1.5s ease;
+          box-shadow: 4px 0 10px rgba(0, 0, 0, 0.3);
+          z-index: 1000;
+          overflow: hidden;
+      
+          ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+  
+            li {
+              background-color: #6e91ea;
+              color: white;
+              padding: 10px 15px;
+              /* // margin-bottom: 1px; */
+              cursor: pointer;
+              border-bottom: 1px solid #ffffff8b;
+              transition: background-color 0.5s ease;
+              a{
+                text-decoration: none;
+                color: #ffffff;
+              }
+            }
+  
+            li:hover {
+              background-color: #0048ff;
+            }
+  
+  
+          }
+        }
+  
+        .active {
+          width: 250px;
+          left: 0;
+        }
+  
+        .List_Revenue_Product {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          /* // justify-content: center; */
+          align-items: center;
+          flex-direction: column;
+         
+
+          .Search{
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            flex-direction: row;
+            width: 100%;
+            height: 40px;
+            background-color: #ffffff;
+            gap: 10px;
+            #id_sp_input{
+                width: 250px;
+            }
+            #day_input, #month_input, #year_input{
+                width: 150px;
+            }
+            input{
+                height: 30px;
+                border-radius: 10px;
+                border: 1px solid #aaa;
+                padding: 15px;
+                font-size: 15px;
+
+            }
+            button{
+                width: 100px;
+                height: 20px;
+                border-radius: 10px;
+                border: 1px solid #aaa;
+                padding: 15px;
+                font-size: 15px;
+                display: flex;
+                justify-content: center; 
+                align-items: center;
+            }
+          }
+          .Show_Bill{
+            overflow-y: auto;
+            display: grid;
+            width: 100%;
+            height: 515px;
+            display: flex;
+            /* // justify-content: center; */
+            align-items: center;
+            flex-direction: column;
+            gap: 20px;
+            padding: 15px;
+            background-color: #dbdbdb;
+
+            .topic_bill_product{
+              width: 950px;
+              height: 40px;
+              background-color: #3a3a3a;
+              color: #ffffff;
+              display: flex;
+              align-items: center;
+              flex-direction: row;
+
+              #boder{
+                width: 1px;
+                height: 22px;
+                background-color: #ffffff;
+              }
+
+              #id_sp, #name_sp, #day_ban, #soluong, #doanhthu {
+                height: 100%;
+                display: flex;
+                align-items: center;
+                padding: 10px;
+                font-size: 15px;
+              }
+
+              #id_sp { width: 70px; }
+              #name_sp { width: 350px; }
+              #day_ban{ width: 150px; }
+              #soluong{ width: 100px; }
+              #doanhthu{ width: 200px;}
+
+
+            }
+
+            .list_bill_product {
+              width: 100%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              flex-direction: column;
+              gap: 2px;
+
+              .bill {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: row;
+                background-color: #ffffff;
+                border: 1px solid #aaa;
+                transition: 0.5s ease;
+
+                #boder {
+                  width: 1px;
+                  height: 22px;
+                  background-color: #000000;
+                }
+
+                .id_sp, .name_sp, .daymua, .soluong, .doanhthu {
+                    height: 100%;
+                    display: flex;
+                    align-items: center;
+                    padding: 10px;
+                    font-size: 15px;
+                  }
+    
+                  .id_sp { width: 70px; }
+                  .name_sp { width: 350px; }
+                  .daymua{ width: 150px; }
+                  .soluong{ width: 100px; }
+                  .doanhthu{ width: 274px;}
+              }
+            }
+
+            
+
+            
+            .bill:hover{
+                border: 1px solid #ffffff ;
+                box-shadow: 0 0px 10px #1d5dff;
+            }
+          } 
+          .soluong_doanhthu{
+            width: 100%;
+            height: 45px;
+            background-color: #0048ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+            gap: 20px;
+            #total_soluong, #total_doanhthu{
+              width: 300px;
+              height: 30px;
+              background-color: #ffffff;
+              border-radius: 10px;
+              border: 1px solid #ffffff;
+              font-size: 15px;
+              padding: 10px;
+              display: flex;
+              align-items: center;
+              gap: 10px;
+            }
+          } 
+        }
+      }    
+    }
+}
+    
+    
